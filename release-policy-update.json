@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "latestVersion": "2.3.2",
+  "latestBuild": 40,
+  "minimumVersion": "2.3.0",
+  "minimumBuild": 38,
+  "downloadUrl": null,
+  "maintenance": {
+    "active": false,
+    "message": "",
+    "untilUtc": null
+  },
+  "notes": "公网测试用的更新预告。此场景没有安装包。"
+}
