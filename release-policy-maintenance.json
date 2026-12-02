@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "latestVersion": "2.3.1",
+  "latestBuild": 39,
+  "minimumVersion": "2.3.0",
+  "minimumBuild": 38,
+  "downloadUrl": null,
+  "maintenance": {
+    "active": true,
+    "message": "公网测试：在线服务维护提示示例。",
+    "untilUtc": null
+  },
+  "notes": "声轨公网配置测试"
+}
