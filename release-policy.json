@@ -6,9 +6,9 @@
   "minimumBuild": 38,
   "downloadUrl": null,
   "maintenance": {
-    "active": false,
-    "message": "",
+    "active": true,
+    "message": "系统维护",
     "untilUtc": null
   },
-  "notes": "声轨公网配置测试"
+  "notes": "天天开心呀！"
 }
