@@ -6,7 +6,7 @@
   "minimumBuild": 38,
   "downloadUrl": null,
   "maintenance": {
-    "active": true,
+    "active": false,
     "message": "系统维护",
     "untilUtc": null
   },
