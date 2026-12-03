@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "latestVersion": "2.3.4",
-  "latestBuild": 43,
+  "latestBuild": 42,
   "minimumVersion": "2.3.4",
-  "minimumBuild": 43,
+  "minimumBuild": 42,
   "downloadUrl": null,
   "maintenance": {
     "active": true,
