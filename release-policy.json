@@ -6,9 +6,9 @@
   "minimumBuild": 38,
   "downloadUrl": null,
   "maintenance": {
-    "active": false,
+    "active": true,
     "message": "系统维护",
-    "untilUtc": null
+    "untilUtc": "2026-12-03T2:00:00Z"
   },
   "notes": "天天开心呀！"
 }
